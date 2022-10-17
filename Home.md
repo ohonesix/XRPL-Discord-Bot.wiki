@@ -4,6 +4,14 @@ This project aims to be a leader in terms of Discord and XRPL integration. It is
 
 The open source version is made possible by a grant from Ripple to [ohonesix](https://ohonesix.com/).
 
+## Features
+
+- link user wallets (via DM to the bot or with a `/linkwallet` server command
+- automatic scanning for wallet holding changes
+- automatic assigning/removing roles based on holdings/changes
+- `/price` command for live token trading prices from Sologenic
+- Admin commands (delete wallet, list users for roles)
+
 ## Installation
 
 See [Installation Instructions](https://github.com/jacobpretorius/XRPL-Discord-Bot/wiki/Installation-Instructions)
