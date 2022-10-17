@@ -11,3 +11,7 @@ See [Installation Instructions](https://github.com/jacobpretorius/XRPL-Discord-B
 ## Issues
 
 See [Issues](https://github.com/jacobpretorius/XRPL-Discord-Bot/issues)
+
+## Contributing
+
+See [Project Guidelines](https://github.com/jacobpretorius/XRPL-Discord-Bot/wiki/Project-Guidelines)
