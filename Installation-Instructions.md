@@ -1,14 +1,15 @@
 The bot needs to be hosted somewhere, but you don't need much in terms of resources. You should be able to use a cheap Digital Ocean droplet as long as you have root/admin access and can open up some firewall ports. A static IP/custom domain would be useful, but once again you can use something like DuckDns for a forwarding url.
 
-## Requirements
+## Hardware Requirements
 
 A server with at least the following:
 - Node 16.17.x
 - MongoDb 6.0.0 Community
+- 512mb of RAM available for the bot
 
 You can use Windows or Linux (Mac) as long as you have Node working and installed.
 
-The default configuration uses the shared XRPL cluster from `xrplcluster.com` however in the real world you will find this is likely too slow so you may want to run your own Rippled server. That is outside of the scope of this guide, you can read more here TODO-LINK-RIPPLED-SETUP.
+The default configuration uses the shared XRPL cluster from `xrplcluster.com` however in the real world you will find this is likely too slow so you may want to run your own Rippled server. That is outside of the scope of this guide, you can read more at [install and manage Rippled](https://xrpl.org/manage-the-rippled-server.html).
 
 ## Build and Configuration
 
