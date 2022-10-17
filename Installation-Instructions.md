@@ -37,7 +37,7 @@ Copy the url above and change the `CHANGE-ME` value to your Application ID we go
 
 You need to setup the roles on your Discord server you want assigned based on holdings and get your admin/mod users Discord IDs so they can use the admin commands this bot has.
 
-The bot can only assign roles "below" itself in the Discord role list, so make sure to put the bot role high up in the list. You also need to make another role for the bot which gives it rights to manage user roles, such as server admin rights.
+The bot can only assign roles "below" itself in the Discord role list, so make sure to put the bot role high up in the list. You also need to make another role for the bot which gives it rights to manage user roles, such as server admin.
 
 You can right click a user in Discord and choose "Copy ID" to get their Discord ID. Do this for all your admins/mods you want using the bot admin commands and keep these ID's for later.
 
@@ -52,7 +52,7 @@ This is probably the quickest way to get the bot running, and some of these step
 3. Navigate there using a terminal e.g. `cd /xrplbot`
 4. Install dependencies `npm install`
 5. Open `src/settings.ts` using a text editor of your choice
-6. Change all the values for your configuration marked with `replace-me` with the values we prepared earlier.
+6. Change all the values for your configuration marked with `replace-me` with the values we prepared earlier. Save all changes once done.
 7. In the terminal run `npm run start`
 8. Verify it is running by visiting http://localhost:5880 (or whatever port you set it to listen to in the settings file)
 9. Verify Discord setup is working by seeing the bot come online in Discord. DM the bot "help" and it should respond with the available commands. If so, you're good to go!
