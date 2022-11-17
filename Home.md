@@ -6,7 +6,8 @@ The open source version is made possible by a grant from Ripple to [ohonesix](ht
 
 ## Features
 
-- link user wallets (via DM to the bot or with a `/linkwallet` server command
+- link user wallets (via DM to the bot or with a `/linkwallet` server command)
+- (optional) link wallet using XUMM securely
 - automatic scanning for wallet holding changes
 - automatic assigning/removing roles based on holdings/changes
 - `/price` command for live token trading prices from Sologenic
