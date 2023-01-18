@@ -98,6 +98,7 @@ You can optionally enable "login with XUMM" functionality, where users are prese
 By default, the bot listens on `/xummWebhook` for web requests from the XUMM servers back to the bot. 
 
 From the XUMM developer dashboard (where you also get the API Key and Secret) you need to fill in your bots webhook address
+
 <img width="649" alt="Screenshot 2023-01-18 at 7 46 24 pm" src="https://user-images.githubusercontent.com/17687841/213279843-fc99062d-1134-45e2-9cd7-de1b6666c7cd.png">
 
 For example if your bot has an associated publicly available domain "xrpldiscordproject.com" you need to fill in "https://xrpldiscordproject.com/xummWebhook". You can also put your bots IP address in directly, but this is not recommended unless you have a static IP address. You can use something like Ngrok for local testing/debugging.
