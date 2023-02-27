@@ -95,10 +95,12 @@ You can configure how often these are run and fine tine it for your needs and av
 
 You can optionally enable "login with XUMM" functionality, where users are presented with a QR code they can scan in XUMM to sign in with their wallet when doing the link-wallet process.
 
+To do this you need to register the bot as a new XUMM application at https://apps.xumm.dev
+
 By default, the bot listens on `/xummWebhook` for web requests from the XUMM servers back to the bot. 
 
 From the XUMM developer dashboard (where you also get the API Key and Secret) you need to fill in your bots webhook address
 
 <img width="649" alt="Screenshot 2023-01-18 at 7 46 24 pm" src="https://user-images.githubusercontent.com/17687841/213279843-fc99062d-1134-45e2-9cd7-de1b6666c7cd.png">
 
-For example if your bot has an associated publicly available domain "xrpldiscordproject.com" you need to fill in "https://xrpldiscordproject.com/xummWebhook". You can also put your bots IP address in directly, but this is not recommended unless you have a static IP address. You can use something like Ngrok for local testing/debugging.
+For example if your bot has a forwarded publicly available domain "xrpldiscordproject.com" you need to fill in "https://xrpldiscordproject.com/xummWebhook". You can also put your bots IP address in directly such as "http://123.123.123.123:5880/xummWebhook", but this is not recommended unless you have a static IP address. You can use something like Ngrok for local testing/debugging.
