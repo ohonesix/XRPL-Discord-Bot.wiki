@@ -8,10 +8,11 @@ The open source version is made possible by a grant from Ripple to [ohonesix](ht
 
 - link user wallets (via DM to the bot or with a `/linkwallet` server command)
 - (optional) link wallet using XUMM securely
-- automatic scanning for wallet holding changes
+- automatic scanning for wallet holding (token/IOU/NFT) changes
 - automatic assigning/removing roles based on holdings/changes
+- XLS-20 NFT support
 - `/price` command for live token trading prices from Sologenic
-- Admin commands (delete wallet, list users for roles)
+- Admin management commands (delete wallet, list users for roles)
 
 ## Installation
 
