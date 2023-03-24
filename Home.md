@@ -18,6 +18,10 @@ The open source version is made possible by a grant from Ripple to [ohonesix](ht
 
 See [Installation Instructions](https://github.com/jacobpretorius/XRPL-Discord-Bot/wiki/Installation-Instructions)
 
+## Upgrading
+
+See [Upgrading Versions](https://github.com/jacobpretorius/XRPL-Discord-Bot/wiki/Upgrading-Versions)
+
 ## Issues
 
 See [Issues](https://github.com/jacobpretorius/XRPL-Discord-Bot/issues)
