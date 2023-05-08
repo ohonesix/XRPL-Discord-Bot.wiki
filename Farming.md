@@ -12,11 +12,11 @@ You can customise how much $TOKEN a user gets based on their holdings. By defaul
 
 USER HAS : THEY GET
 
-1 : 0.1 $TOKEN
+1 -> 0.1 $TOKEN
 
-5 : 1 $TOKEN
+5 -> 1 $TOKEN
 
-15 : 5 $TOKEN
+15 -> 5 $TOKEN
 
 ## User Commands
 
