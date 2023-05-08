@@ -11,7 +11,9 @@ The open source version is made possible by a grant from Ripple to [ohonesix](ht
 - automatic scanning for wallet holding (token/IOU/NFT) changes
 - automatic assigning/removing roles based on holdings/changes
 - XLS-20 NFT support
+- (optional) farming for $TOKEN rewards based on user wallet holdings over 1 week (168 hours)
 - `/price` command for live token trading prices from Sologenic
+- `/richlist` command for top 10 known users richlist
 - Admin management commands (delete wallet, list users for roles)
 
 ## Installation
