@@ -18,6 +18,8 @@ USER HOLDINGS/POINT : $TOKEN THEY EARN
 
 15 -> 5 $TOKEN
 
+Users can only have one farming timer active at a time. When the timer completes they can start another.
+
 ## User Commands
 
 ### Start Farming
@@ -25,6 +27,13 @@ USER HOLDINGS/POINT : $TOKEN THEY EARN
 Users need to DM the bot "Start farming" to start their farming. The bot automatically picks the "highest" tier for them to farm, so they get the highest possible rewards.
 
 ![image](https://user-images.githubusercontent.com/17687841/236842293-2a366639-409a-4f83-b00b-56d4dd8cb274.png)
+
+### Check farming
+
+Users can check their progress for the active farming timer.
+
+![image](https://user-images.githubusercontent.com/17687841/236844202-920fcddf-33ab-4543-9a37-17eb762e704c.png)
+
 
 ### Stop Farming
 
