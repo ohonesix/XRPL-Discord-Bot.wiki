@@ -11,8 +11,11 @@ The period to complete farming is set to 1 week (168 hours) by default. Users ge
 You can customise how much $TOKEN a user gets based on their holdings. By default the following example levels are configured in the settings file
 
 USER HAS : THEY GET
+
 1 : 0.1 $TOKEN
+
 5 : 1 $TOKEN
+
 15 : 5 $TOKEN
 
 ## User Commands
