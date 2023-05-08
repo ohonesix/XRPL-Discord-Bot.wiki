@@ -80,10 +80,13 @@ You can use anything that will automatically send a GET request to these endpoin
 
 The easiest way to achieve this is on a Linux based distro is using a cron job on the host server/machine:
 1. Open crontab with `crontab -e`
-2. Add the following two cron jobs
+2. Add the following cron jobs
 ```
 */20 * * * * /usr/bin/curl -k -s http://127.0.0.1:5880/updateWallets > /dev/null
 */29 * * * * /usr/bin/curl -k -s http://127.0.0.1:5880/updateAccounts > /dev/null
+# IF YOU ARE USING FARMING ALSO UNCOMMENT THE NEXT CRON JOB 
+# BY REMOVING THE HASH AT THE START
+# 0 * * * * /usr/bin/curl -k -s http://127.0.0.1:5880/updateFarmingWallets > /dev/null
 ```
 3. Save the changes and exit the crontab file
 4. You should see a message in the terminal that the crontab was updated/saved
@@ -91,7 +94,7 @@ The easiest way to achieve this is on a Linux based distro is using a cron job o
 
 You can configure how often these are run and fine tine it for your needs and available resources. Do note as mentioned previously, using the share XRPL cluster is slow for `/updateWallets` and you may have to decrease how often it runs by changing the `*/20` (every 20 minutes) to something like `*/45` (every 45 minutes) or similar. Standard crontab so you can use https://crontab.guru/ to help generate it. 
 
-## XUMM Setup
+## XUMM Login Setup
 
 You can optionally enable "login with XUMM" functionality, where users are presented with a QR code they can scan in XUMM to sign in with their wallet when doing the link-wallet process.
 
@@ -99,8 +102,10 @@ To do this you need to register the bot as a new XUMM application at https://app
 
 By default, the bot listens on `/xummWebhook` for web requests from the XUMM servers back to the bot. 
 
-From the XUMM developer dashboard (where you also get the API Key and Secret) you need to fill in your bots webhook address
+From the XUMM developer dashboard (where you also get the API Key and Secret) you need to fill in your bots public /xummWebhook address in their webhook field.
 
 <img width="649" alt="Screenshot 2023-01-18 at 7 46 24 pm" src="https://user-images.githubusercontent.com/17687841/213279843-fc99062d-1134-45e2-9cd7-de1b6666c7cd.png">
 
-For example if your bot has a forwarded publicly available domain "xrpldiscordproject.com" you need to fill in "https://xrpldiscordproject.com/xummWebhook". You can also put your bots IP address in directly such as "http://123.123.123.123:5880/xummWebhook", but this is not recommended unless you have a static IP address. You can use something like Ngrok for local testing/debugging.
+For example if your bot has a forwarded publicly available domain "xrpldiscordproject.com" you need to fill in "https://xrpldiscordproject.com/xummWebhook".
+
+You can also put your bots IP address in directly such as "http://123.123.123.123:5880/xummWebhook", but this is not recommended unless you have a static IP address. You can use something like Ngrok for local testing/debugging.
