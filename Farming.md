@@ -39,7 +39,8 @@ Users can check their progress for the active farming timer.
 
 If a user wants to stop their farming timer, perhaps to move to a higher or lower tier, they can delete their active/paused session and start again. No progress is kept.
 
-![image](https://user-images.githubusercontent.com/17687841/236842584-6d9ce390-539e-4748-82b0-e00c4dcd8d96.png)
+![image](https://user-images.githubusercontent.com/17687841/236844369-2850bdc6-32fd-4e20-8110-cce1cf4ee66b.png)
+
 
 ## Payout
 
