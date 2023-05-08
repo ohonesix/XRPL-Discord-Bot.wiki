@@ -1,5 +1,8 @@
 With the release of v1.4.0 the bot now supports a simple version of "farming". 
 
+![image](https://user-images.githubusercontent.com/17687841/236845827-ca7f9f26-9017-4fec-a27d-133307e13d8f.png)
+
+
 # How It Works
 
 Farming makes it possible for users to "earn" a token or get rewarded by a mechanism of your choice. For this guide (and in code) we call this reward $TOKEN - it can be configured to be called something else in the `src/settings.ts` file.
