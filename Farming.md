@@ -1,4 +1,4 @@
-With the release of v1.4.0 the bot now supports a basic version of "farming". 
+With the release of v1.4.0 the bot now supports a simple version of "farming". 
 
 # How It Works
 
