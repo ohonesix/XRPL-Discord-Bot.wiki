@@ -2,13 +2,15 @@ With the release of v1.4.0 the bot now supports a simple version of "farming".
 
 # How It Works
 
-Farming makes it possible for users to "earn" a token or reward mechanism of your choice. For this guide (and in code) we call this $TOKEN - it can be configured to be called something else in the `src/settings.ts` file.
+Farming makes it possible for users to "earn" a token or get rewarded by a mechanism of your choice. For this guide (and in code) we call this reward $TOKEN - it can be configured to be called something else in the `src/settings.ts` file.
 
-In the settings file you can also configure how much users "earn" based on their holdings.
+In the settings file you can configure how much a user "earns" based on their holdings in their linked wallet(s).
 
-The period to complete farming is set to 1 week (168 hours) by default. Users get credited for every hour they complete only if they have enough holdings/points in their wallets for that hour. If their holdings/points drops below the required value their farming pauses automatically until they increase their holdings again in the future; then progress restores where it was.
+The period to complete farming is set to 1 week (168 hours) by default. Users get credited for every hour they "farm" only if they have enough holdings/points in their wallets for that hour.
 
-You can customise how much $TOKEN a user gets based on their holdings. By default the following example levels are configured in the settings file
+If their holdings/points drops below the required value their farming pauses automatically until they increase their holdings again in the future; then progress restores form where it was.
+
+You can customise how much $TOKEN a user earns based on their holdings. By default the following three example levels are configured in the settings file
 
 USER HOLDINGS/POINT : $TOKEN THEY EARN
 
@@ -18,7 +20,7 @@ USER HOLDINGS/POINT : $TOKEN THEY EARN
 
 15 -> 5 $TOKEN
 
-Users can only have one farming timer active at a time. When the timer completes they can start another.
+Users can only have one farming timer active at a time. They automatically farm for the highest "level" they qualify based on their holdings. When the timer completes they can start another.
 
 ## User Commands
 
@@ -44,7 +46,7 @@ If a user wants to stop their farming timer, perhaps to move to a higher or lowe
 
 ## Payout
 
-Payout is **not** automatic. When a users farming timer completes, a message is posted to a channel as defined in `src/settings.ts` for your mods/admins to action. 
+Payout is **not** automatic. When a users farming timer completes, a message is posted to a Discord channel as defined in `src/settings.ts` for your mods/admins to action. 
 
 ![image](https://user-images.githubusercontent.com/17687841/236841980-fcfffd0a-2d03-4099-b164-e49e1f1c02b1.png)
 
