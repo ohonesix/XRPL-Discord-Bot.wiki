@@ -4,6 +4,9 @@ This project aims to be a leader in terms of Discord and XRPL integration. It is
 
 The open source version is made possible by a grant from Ripple to [ohonesix](https://ohonesix.com/).
 
+![image](https://user-images.githubusercontent.com/17687841/236843244-8df9e66f-e247-49ff-b99b-4aca79316dce.png)
+
+
 ## Features
 
 - link user wallets (via DM to the bot or with a `/linkwallet` server command)
